@@ -8,6 +8,7 @@ et seejärel näha kaardilt kõiki enda läheduses asuvaid jõusaale (esialgu 10
 * Aktsepteeri sisestatud aadress
 * Valideeri sisestatud aadress
 * Veebilehel on olemas Google Maps kaart
+* Filtreeri jõusaalid kauguse järgi (teenuse kasutaja asukohast)
 * Kuva kaardile läheduses asuvad jõusaalid või kuva veateade (vale aadress/jõusaale ei leitud)
 * Kuva eraldi listina leitud jõusaalide nimekiri
 
@@ -23,4 +24,5 @@ et seejärel näha kaardilt kõiki enda läheduses asuvaid jõusaale (esialgu 10
 3. Veebilehe esialgne disain - **Maht:** 2 päeva **Tähtaeg:** 17.02 - Karli
 4. Google Maps API integreerimine - **Maht:** 1 päev **Tähtaeg:** 28.02 - Karli
 5. Sisestatud aadressi otsimine ja fikseerimine kaardil - **Maht:** 3 päeva **Tähtaeg:** 03.03 -  Andri/Karli
-6. Vahearuande koostamine - **Maht:** 1 päev **Tähtaeg:** 23.02 - Andri
+6. Sisestatud aadressi järgi jõusaalide filtreerimine - **Maht:** 3 päeva **Tähtaeg:** 06.03 - Reimo/Andri/Karli
+7. Vahearuande koostamine - **Maht:** 1 päev **Tähtaeg:** 23.02 - Andri
