@@ -1,5 +1,17 @@
-Karli:
+# **Karli:**
+* Veebilehe esialgse disaini loomine
+* Google Maps API integreerimine
+* Aadressi sisestuseks box'i lisamine
 
-Reimo:
+*React toimimise õppimine
 
-Andri:
+# **Reimo:**
+*Github repository loomine
+
+*Reacti õppimine
+
+# **Andri:**
+*User storie tegemine
+*Tehtud tööde raporti tegemine
+
+*Reacti õppimine
